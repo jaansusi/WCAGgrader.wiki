@@ -1,3 +1,3 @@
 Welcome to the WCAGgrader wiki!  
-Overall  
+[Overall](https://github.com/jaansusi/WCAGgrader/wiki/Overall)  
 Plugin  
