@@ -1,3 +1,3 @@
 Welcome to the WCAGgrader wiki!  
 [Overall](https://github.com/jaansusi/WCAGgrader/wiki/Overall)  
-[Plugin](https://github.com/jaansusi/WCAGgrader/wiki/Plugin%28s%29)
+[Functions in the plugin](https://github.com/jaansusi/WCAGgrader/wiki/Plugin%28s%29)
