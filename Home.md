@@ -1,3 +1,3 @@
-Welcome to the WCAGgrader wiki!
-Overall
-Plugin
+Welcome to the WCAGgrader wiki!  
+Overall  
+Plugin  
